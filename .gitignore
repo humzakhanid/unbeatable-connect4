@@ -1,0 +1,9 @@
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+/bin/
+/out/
+/target/
+.DS_Store
+Thumbs.db
